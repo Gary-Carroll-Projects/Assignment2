@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Test results
+.pytest_cache/
+
+# Local credentials
+credentials.txt
+.env
+
+# Generated build files
+build_workspace/
